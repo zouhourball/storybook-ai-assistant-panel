@@ -28,11 +28,19 @@ Get a free key at [console.groq.com](https://console.groq.com).
 
 ### 3. Start the AI server
 
+The server is deployed on Render at:
+
+```
+https://storybook-ai-assistant-panel.onrender.com
+```
+
+To run it locally instead:
+
 ```bash
 node src/addon/server.js
 ```
 
-The server runs on `http://localhost:3101` and builds the index from `src/docs/components.md` on startup.
+The local server runs on `http://localhost:3101` and builds the index from `src/docs/components.md` on startup.
 
 ### 4. Start Storybook
 

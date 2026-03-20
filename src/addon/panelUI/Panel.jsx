@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from "react";
 import { useParameter } from "storybook/manager-api";
 import { styles, globalCSS } from "./panel.styles.js";
 
-const API_URL = "http://localhost:3101/api/ask";
+const API_URL = "https://storybook-ai-assistant-panel.onrender.com";
 
 /*SUGGESTIONS are the quick-action buttons shown when the chat is empty.*/
 
