@@ -11,7 +11,7 @@ import { HuggingFaceEmbedding } from "@llamaindex/huggingface";
 /*Standard Express setup. cors() allows your Storybook panel (running on port 6006) to call this server. express.json() lets you read the request body.*/
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
-const PORT = 3101;
+const PORT = process.env.PORT || 3101;
 
 /*This tells LlamaIndex to use Claude as its language model. It reads the API key from your .env file automatically.*/
 app.use(cors());
