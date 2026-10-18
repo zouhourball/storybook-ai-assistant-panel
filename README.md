@@ -52,6 +52,34 @@ npm run storybook
 
 Storybook runs on `http://localhost:6006`. Open any story and find the **🤖 AI Assistant** tab in the addons panel at the bottom.
 
+## Finding the AI Assistant panel
+
+The assistant lives in Storybook's **addons panel**, alongside tabs like *Controls*, *Actions* and *Accessibility*.
+
+1. Open Storybook (locally at `http://localhost:6006`, or the deployed GitHub Pages build).
+2. In the left sidebar, select a **story** (e.g. *Button → Primary*). The panel only appears on story pages, not on *Docs* pages.
+3. Look at the addons panel below the canvas and click the **🤖 AI Assistant** tab.
+4. Type a question, or click one of the suggested prompts, and press **Enter** (**Shift + Enter** adds a new line).
+
+Can't see it?
+
+- **Addons panel hidden** — press **⌥ A** (Alt + A on Windows/Linux) to toggle it, or use the **⋯** menu next to the Storybook logo → *Show addons panel*.
+- **Panel on the right instead of the bottom** — press **⌥ D** (Alt + D) to switch its orientation; the tab is still there.
+- **Tab not listed** — it may be collapsed into the overflow; widen the panel or scroll the tab bar.
+- **"Could not reach the server"** — the AI server isn't running or the Render instance is waking up from sleep. Wait a few seconds and try again, or start the server locally (see step 3).
+
+The assistant uses the current story's `componentName` parameter to know which component you're looking at, so make sure each stories file sets it:
+
+```ts
+const meta = {
+  title: "Example/Button",
+  component: Button,
+  parameters: {
+    componentName: "Button",
+  },
+};
+```
+
 ## Requirements
 
 - Node.js 20 or higher
